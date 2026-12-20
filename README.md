@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm GhostVortex44 🧪
 
-<!--
-**GhostVortex44/GhostVortex44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer. Talk is cheap, show me the code.
 
-Here are some ideas to get you started:
+> Keep it simple. | Freelance developer • PHP • native French, learning Finnish • gardening & drums
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly debugging, side projects and APIs.
+
+**What do you do outside of code?**
+Enjoys open source and 3D printing. A firm believer in good documentation.
+
+**Which languages do you speak?**
+Native Arabic, fluent Turkish.
+
+**What do you work with?**
+C#, TypeScript & Node.js, Kotlin & Android, SQL & PostgreSQL, C++, Dart, Julia.
+
+_Cheers!_
